@@ -45,14 +45,20 @@
 4. 点击"显示/隐藏时钟"按钮可以切换时钟的显示状态
 5. 在网页上，可以通过拖拽时钟来调整其位置
 
-## 图标生成
+## UI演示
 
-项目包含一个图标生成器（generate_icons.html），可以用来生成插件所需的图标：
 
-1. 在浏览器中打开generate_icons.html
-2. 点击"生成图标"按钮生成时钟图标
-3. 点击"下载图标"按钮下载图标文件
-4. 将下载的图标文件（icon16.png、icon48.png、icon128.png）移动到src/images目录下
+<img width="369" height="614" alt="image" src="https://github.com/user-attachments/assets/877b450b-08f9-41e9-ac95-5c74c9bf25f9" />
+
+
+<img width="369" height="614" alt="image" src="https://github.com/user-attachments/assets/80a33cb1-47e1-413d-a55e-037c385973a9" />
+
+
+<img width="1709" height="877" alt="image" src="https://github.com/user-attachments/assets/43f42c49-48c6-4c94-99e3-7e47a7ce802c" />
+
+
+
+
 
 ## 开发说明
 
