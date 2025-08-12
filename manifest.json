@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "时间显示器",
+  "version": "1.0",
+  "description": "一个美观的时钟插件，实时显示当前时间，支持多种时区选择，可固定在页面上任意位置，支持浅色/深色主题",
+  "author": "青山",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "src/images/icon16.png",
+      "48": "src/images/icon48.png",
+      "128": "src/images/icon128.png"
+    }
+  },
+  "permissions": ["storage", "tabs"],
+  "background": {
+    "service_worker": "src/js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/js/content.js"],
+      "css": ["src/css/content.css"]
+    }
+  ],
+  "icons": {
+    "16": "src/images/icon16.png",
+    "48": "src/images/icon48.png",
+    "128": "src/images/icon128.png"
+  }
+}

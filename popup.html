@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>时间显示器</title>
+  <link rel="stylesheet" href="src/css/popup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>时间显示器</h1>
+    
+    <div class="settings-group">
+      <label for="timezone"><i class="fas fa-globe-asia"></i> 选择时区</label>
+      <select id="timezone">
+        <option value="Asia/Shanghai">中国 (UTC+8)</option>
+        <option value="America/New_York">纽约 (UTC-4/5)</option>
+        <option value="Europe/London">伦敦 (UTC+0/1)</option>
+        <option value="Asia/Tokyo">东京 (UTC+9)</option>
+        <option value="Australia/Sydney">悉尼 (UTC+10/11)</option>
+        <option value="Pacific/Honolulu">夏威夷 (UTC-10)</option>
+      </select>
+    </div>
+    
+    <div class="settings-group">
+      <label for="size"><i class="fas fa-text-height"></i> 显示大小</label>
+      <input type="range" id="size" min="1" max="3" step="1" value="2">
+      <div class="size-labels">
+        <span>小</span>
+        <span>中</span>
+        <span>大</span>
+      </div>
+    </div>
+    
+    <div class="settings-group">
+      <label for="position"><i class="fas fa-arrows-alt"></i> 显示位置</label>
+      <select id="position">
+        <option value="top-left">左上角</option>
+        <option value="top-right">右上角</option>
+        <option value="bottom-left">左下角</option>
+        <option value="bottom-right">右下角</option>
+      </select>
+    </div>
+    
+    <div class="settings-group">
+      <label for="format"><i class="fas fa-clock"></i> 时间格式</label>
+      <select id="format">
+        <option value="12">12小时制</option>
+        <option value="24">24小时制</option>
+      </select>
+    </div>
+    
+    <div class="settings-group">
+      <div class="checkbox-wrapper">
+        <input type="checkbox" id="show-seconds" checked>
+        <label for="show-seconds"><i class="fas fa-stopwatch"></i> 显示秒数</label>
+      </div>
+    </div>
+    
+    <div class="settings-group">
+      <div class="checkbox-wrapper">
+        <input type="checkbox" id="show-date">
+        <label for="show-date"><i class="fas fa-calendar-alt"></i> 显示日期</label>
+      </div>
+    </div>
+    
+    <div class="settings-group">
+      <label for="theme"><i class="fas fa-paint-brush"></i> 主题</label>
+      <select id="theme">
+        <option value="light">浅色</option>
+        <option value="dark">深色</option>
+        <option value="auto">自动</option>
+      </select>
+    </div>
+    
+    <div class="button-group">
+      <button id="save"><i class="fas fa-save"></i> 保存设置</button>
+      <button id="toggle"><i class="fas fa-eye"></i> 显示/隐藏时钟</button>
+    </div>
+    
+    <div class="preview">
+      <h3>预览</h3>
+      <div id="clock-preview" class="size-medium theme-light">
+        <div class="date">2025年8月7日 星期四</div>
+        <div class="time">22:00:00</div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="src/js/popup.js"></script>
+</body>
+</html>
